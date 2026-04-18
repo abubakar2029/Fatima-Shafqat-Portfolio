@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+/* my custom styles */
+
+.card {
+  @apply text-[#656565] leading-6 p-5 text-sm;
+  /* @apply bg-[#F8F8F8]  text-[#656565] p-5 text-sm; */
+}
+
+.card-title {
+  @apply text-[#1A1A1A] font-bold text-lg mt-2.5 mb-4;
+}
+
+/* Dark mode variants */
+.dark .card {
+  @apply  text-white;
+}
+
+/* Shared icon size for site images and SVGs */
+.site-icon {
+  width: 1.5rem; /* 24px */
+  height: 1.5rem; /* 24px */
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
